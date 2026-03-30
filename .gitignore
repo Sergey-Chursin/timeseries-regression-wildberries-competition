@@ -27,3 +27,6 @@ dist/
 # Pytest / cache
 .pytest_cache/
 .cache/
+
+# catboost_info
+**/.catboost_info/
