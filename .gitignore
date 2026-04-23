@@ -30,3 +30,4 @@ dist/
 
 # catboost_info
 **/catboost_info/
+data/raw/train_solo_track.parquet
